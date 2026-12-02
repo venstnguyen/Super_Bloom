@@ -1,0 +1,38 @@
+{
+  "Linear Regression": {
+    "val": {
+      "RMSE": 64.54,
+      "MAPE": 42.85,
+      "R2": 0.293
+    },
+    "test": {
+      "RMSE": 49.63,
+      "MAPE": 51.57,
+      "R2": 0.681
+    }
+  },
+  "Support Vector Regression": {
+    "val": {
+      "RMSE": 30.44,
+      "MAPE": 16.81,
+      "R2": 0.843
+    },
+    "test": {
+      "RMSE": 27.24,
+      "MAPE": 21.42,
+      "R2": 0.904
+    }
+  },
+  "Random Forest": {
+    "val": {
+      "RMSE": 31.6,
+      "MAPE": 19.09,
+      "R2": 0.83
+    },
+    "test": {
+      "RMSE": 27.44,
+      "MAPE": 24.67,
+      "R2": 0.902
+    }
+  }
+}
